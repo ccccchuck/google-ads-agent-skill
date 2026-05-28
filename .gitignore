@@ -1,0 +1,24 @@
+.env
+.env.*
+!.env.example
+
+# Google credentials and private exports
+google-ads.yaml
+*google-ads*.yaml
+*client_secret*.json
+*credentials*.json
+*secret*.json
+*refresh_token*
+google-ads-output/
+ad-ops/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/

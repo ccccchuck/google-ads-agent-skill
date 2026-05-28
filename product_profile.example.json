@@ -1,0 +1,37 @@
+{
+  "product_name": "Example Product",
+  "website": "https://www.example.com",
+  "value_proposition": "Describe the core customer problem and why the product is better than alternatives.",
+  "target_audiences": [
+    "Audience segment 1",
+    "Audience segment 2"
+  ],
+  "markets": [
+    "United States",
+    "United Kingdom"
+  ],
+  "primary_conversions": [
+    "Purchase",
+    "Demo request"
+  ],
+  "secondary_conversions": [
+    "Newsletter signup",
+    "Pricing page view"
+  ],
+  "ideal_search_intents": [
+    "high-intent problem keywords",
+    "category comparison keywords",
+    "brand or competitor alternatives if appropriate"
+  ],
+  "negative_intents": [
+    "free-only users if not a free product",
+    "jobs or careers searches if not recruiting",
+    "support/login searches if not acquisition campaigns"
+  ],
+  "target_cpa": {
+    "currency": "USD",
+    "primary_conversion": 50,
+    "secondary_conversion": 10
+  },
+  "notes": "Add positioning, seasonality, funnel constraints, compliance limits, or landing page notes here."
+}
